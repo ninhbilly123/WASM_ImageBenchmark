@@ -89,8 +89,10 @@ button { cursor: pointer; }
 .file-list li span:last-child { flex: none; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .run-button { padding: .68rem .95rem; border: 0; border-radius: .6rem; background: var(--blue); color: #fff; font-weight: 700; }
+.run-button:hover:not(:disabled) { background: #144ca6; }
 .run-button:disabled { background: #e5edf8; color: #415a7c; cursor: not-allowed; }
 .actions p { margin: 0; color: var(--muted); font-size: .875rem; }
+.actions p.is-error { color: #9a3420; font-weight: 600; }
 
 .metrics { display: grid; gap: .7rem; margin: 0; }
 .metric { padding: .85rem 1rem; border-radius: .75rem; border: 1px solid #dce7f4; background: #f7faff; }
@@ -99,6 +101,10 @@ button { cursor: pointer; }
 .metric-value small { color: #3165a3; font-size: .875rem; font-weight: 700; }
 .metric-description, .empty-note { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.45; }
 .empty-note { margin-top: 1rem; }
+.run-details { display: grid; gap: .4rem; margin: .85rem 0 0; padding-top: .85rem; border-top: 1px solid var(--line); font-size: .875rem; }
+.run-details > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .75rem; }
+.run-details dt { color: var(--muted); }
+.run-details dd { margin: 0; font-weight: 650; text-align: right; overflow-wrap: anywhere; }
 .footer { padding-block: 1.25rem; color: var(--muted); font-size: .8125rem; }
 .footer span { margin-inline: .25rem; }
 

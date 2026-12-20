@@ -8,7 +8,7 @@
   <title>Benchmark nén ảnh · Seminar D5</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
-  <script src="demo.js" defer></script>
+  <script type="module" src="demo.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -21,7 +21,7 @@
     </div>
   </header>
 
-  <main class="shell" id="main">
+  <main class="shell" id="main" data-benchmark-state="initializing">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
         <p class="hero-meta">WebAssembly <span aria-hidden="true">/</span> Node.js</p>
@@ -80,7 +80,7 @@
 
         <div class="actions">
           <button class="run-button" id="run-benchmark" type="button" disabled>Chạy phép đo</button>
-          <p>Chờ kết nối codec Wasm và máy chủ Node.js.</p>
+          <p id="status-message" role="status" aria-live="polite">Đang khởi tạo codec Wasm và kiểm tra máy chủ Node.js…</p>
         </div>
       </section>
 
@@ -89,16 +89,23 @@
         <dl class="metrics">
           <div class="metric">
             <dt>Dung lượng tải lên</dt>
-            <dd class="metric-value" aria-label="Chưa đo dung lượng tải lên"><span>—</span><small>MB</small></dd>
-            <dd class="metric-description">Số byte của phần thân HTTP request.</dd>
+            <dd class="metric-value" id="metric-payload-wrap" aria-label="Chưa đo dung lượng tải lên"><span id="metric-payload">—</span><small>MB</small></dd>
+            <dd class="metric-description">Số byte của phần thân HTTP request (1 MB = 1.000.000 byte).</dd>
           </div>
           <div class="metric">
             <dt>Độ trễ đầu-cuối</dt>
-            <dd class="metric-value" aria-label="Chưa đo độ trễ đầu-cuối"><span>—</span><small>ms</small></dd>
-            <dd class="metric-description">Từ lúc bấm gửi đến khi máy chủ xác nhận đã lưu ảnh.</dd>
+            <dd class="metric-value" id="metric-latency-wrap" aria-label="Chưa đo độ trễ đầu-cuối"><span id="metric-latency">—</span><small>ms</small></dd>
+            <dd class="metric-description">Từ lúc bấm gửi đến khi máy chủ xác nhận đã lưu đủ ảnh.</dd>
           </div>
         </dl>
-        <p class="empty-note">Kết quả sẽ xuất hiện sau khi một lượt đo hoàn tất.</p>
+        <p class="empty-note" id="result-note" aria-live="polite">Kết quả sẽ xuất hiện sau khi một lượt đo hoàn tất.</p>
+        <dl class="run-details" id="run-details" hidden>
+          <div><dt>Luồng vừa chạy</dt><dd id="detail-mode">—</dd></div>
+          <div><dt>Ảnh gốc → đầu ra</dt><dd id="detail-sizes">—</dd></div>
+          <div><dt>Nén trình duyệt / máy chủ</dt><dd id="detail-compress">—</dd></div>
+          <div><dt>Ghi đĩa máy chủ</dt><dd id="detail-write">—</dd></div>
+          <div><dt>Pre-warm Wasm (chi phí phụ)</dt><dd id="detail-wasm">—</dd></div>
+        </dl>
       </section>
     </div>
   </main>
