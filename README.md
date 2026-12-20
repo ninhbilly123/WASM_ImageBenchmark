@@ -18,18 +18,26 @@ Seminar CSC13114 CQ2023/3. Nhóm chọn nén ảnh làm phạm vi khảo sát.
 
 ### Tải repo và mở demo
 
-Cần Git để clone repo và một trình duyệt để mở demo. Chạy hai lệnh sau trong thư mục bạn muốn lưu dự án.
+Cần Git, Node.js (khuyến nghị bản LTS 22+ hoặc 24+) và một trình duyệt hỗ trợ WebAssembly. Chạy các lệnh sau trong thư mục bạn muốn lưu dự án:
 
 ```sh
 git clone https://github.com/ninhbilly123/WASM_ImageBenchmark.git
 cd WASM_ImageBenchmark
+npm ci
+npm start
 ```
 
-Mở [`demo/index.html`](demo/index.html) trực tiếp trong trình duyệt. Bạn có thể chọn vị trí nén, chọn hoặc kéo thả JPEG và xóa lô ảnh. Danh sách hiển thị dung lượng tệp đầu vào.
+Mở `http://127.0.0.1:3000/` trong trình duyệt (tự chuyển sang `/demo/`). Máy chủ Node.js sẽ pre-warm sẵn `@jsquash/jpeg@1.6.0` trước khi nhận kết nối; trên giao diện bạn có thể chọn vị trí nén (**Máy chủ** hoặc **Trình duyệt**), chọn/kéo thả ảnh JPEG và bấm **Chạy phép đo** để xem dung lượng tải lên (`MB`), độ trễ đầu-cuối (`ms`) và chi tiết xử lý.
+
+Để kiểm tra nhanh hợp đồng API (`/api/health`, `/api/benchmark`), bộ đếm byte tải lên và độ khớp SHA-256 giữa hai luồng trên 1 ảnh và lô 10 ảnh:
+
+```sh
+npm run test:integration
+```
 
 ### Chạy lại phép đo
 
-**Đang triển khai.** Nút **Chạy phép đo** đang chờ tích hợp codec Wasm và máy chủ Node.js. Khi benchmark sẵn sàng, mục này sẽ hướng dẫn chuẩn bị bộ 10 JPEG và chạy một lệnh để in số đo, đồng thời lưu log vào [`results/`](results/).
+**Đang hoàn thiện phần tự động hóa đo hàng loạt.** Giao diện `demo/`, pipeline Wasm dùng chung (`shared/codec.js`) và máy chủ Node.js (`server/index.js`) đã được tích hợp cho cả hai luồng. Mục này sẽ được bổ sung bộ ảnh chuẩn 10 JPEG (~50 MB) và lệnh `npm run measure` (Playwright + giới hạn mạng CDP) để tự động chạy 5 cặp xen kẽ và lưu log vào [`results/`](results/).
 
 ## Hồ sơ seminar
 
