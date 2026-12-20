@@ -1,0 +1,11 @@
+{
+  "name": "wasm-image-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Seminar D5: Client-side vs Server-side WebAssembly JPEG compression benchmark",
+  "scripts": {},
+  "dependencies": {
+    "@jsquash/jpeg": "1.6.0"
+  }
+}
