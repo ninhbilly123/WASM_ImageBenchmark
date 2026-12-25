@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 355" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-label="Biểu đồ so sánh dung lượng tải lên và độ trễ đầu-cuối từ reported-benchmark.json">
+  <rect width="860" height="355" fill="#ffffff" rx="8"/>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#0f172a">Seminar D5 — Nén Wasm ở máy chủ (Server) vs. trình duyệt (Browser)</text>
+  <text x="24" y="45" font-size="11" fill="#475569">Lô 10 ảnh JPEG cố định (49,61 MB gốc) · @jsquash/jpeg@1.6.0 (quality 75, tuần tự) · 5 cặp xen kẽ/cấu hình · Trung vị &amp; [min, max]</text>
+
+  <!-- Panel 1: Upload Payload -->
+  <text x="176" y="54" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Dung lượng tải lên (MB)</text>
+  <line x1="56" y1="257" x2="296" y2="257" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="261" text-anchor="end" font-size="11" fill="#475569">0</text>
+  <line x1="56" y1="221.54545454545456" x2="296" y2="221.54545454545456" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="225.54545454545456" text-anchor="end" font-size="11" fill="#475569">10</text>
+  <line x1="56" y1="186.0909090909091" x2="296" y2="186.0909090909091" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="190.0909090909091" text-anchor="end" font-size="11" fill="#475569">20</text>
+  <line x1="56" y1="150.63636363636363" x2="296" y2="150.63636363636363" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="154.63636363636363" text-anchor="end" font-size="11" fill="#475569">30</text>
+  <line x1="56" y1="115.18181818181819" x2="296" y2="115.18181818181819" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="119.18181818181819" text-anchor="end" font-size="11" fill="#475569">40</text>
+  <line x1="56" y1="79.72727272727272" x2="296" y2="79.72727272727272" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="83.72727272727272" text-anchor="end" font-size="11" fill="#475569">50</text>
+  <line x1="56" y1="257" x2="296" y2="257" stroke="#64748b" stroke-width="1.2"/>
+
+  <rect x="100" y="81.10999999999999" width="58" height="175.89000000000001" fill="#334155" rx="3"/>
+  <text x="129" y="75.10999999999999" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">49.61 MB</text>
+  <text x="129" y="274" text-anchor="middle" font-size="11" fill="#334155">Server</text>
+
+  <rect x="194" y="231.3309090909091" width="58" height="25.669090909090897" fill="#0f766e" rx="3"/>
+  <text x="223" y="225.3309090909091" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">7.24 MB</text>
+  <text x="223" y="274" text-anchor="middle" font-size="11" fill="#334155">Browser</text>
+
+  <text x="176" y="292" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">HTTP request body</text>
+  <text x="176" y="307" text-anchor="middle" font-size="10.5" fill="#0f766e">-42.37 MB (-85.41%)</text>
+
+  <!-- Panel 2: End-to-End Latency -->
+  <text x="602" y="54" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Độ trễ đầu-cuối trung vị (giây) &amp; [min, max]</text>
+  <line x1="376" y1="257" x2="828" y2="257" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="368" y="261" text-anchor="end" font-size="11" fill="#475569">0</text>
+  <line x1="376" y1="205.68421052631578" x2="828" y2="205.68421052631578" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="368" y="209.68421052631578" text-anchor="end" font-size="11" fill="#475569">10</text>
+  <line x1="376" y1="154.3684210526316" x2="828" y2="154.3684210526316" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="368" y="158.3684210526316" text-anchor="end" font-size="11" fill="#475569">20</text>
+  <line x1="376" y1="103.05263157894737" x2="828" y2="103.05263157894737" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="368" y="107.05263157894737" text-anchor="end" font-size="11" fill="#475569">30</text>
+  <line x1="376" y1="257" x2="828" y2="257" stroke="#64748b" stroke-width="1.2"/>
+  
+    
+    <rect x="418" y="187.66133552631578" width="64" height="69.33866447368422" fill="#94a3b8" rx="2"/>
+    <rect x="418" y="83.22164473684211" width="64" height="104.43969078947367" fill="#334155" rx="2"/>
+    <line x1="450" y1="82.2912894736842" x2="450" y2="85.19884210526317" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="444" y1="82.2912894736842" x2="456" y2="82.2912894736842" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="444" y1="85.19884210526317" x2="456" y2="85.19884210526317" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="450" y="76.2912894736842" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">33.86 s</text>
+    <text x="450" y="274" text-anchor="middle" font-size="11" fill="#334155">Server</text>
+    <rect x="500" y="191.24240789473686" width="64" height="65.75759210526314" fill="#5eead4" rx="2"/>
+    <rect x="500" y="175.7255394736842" width="64" height="15.516868421052664" fill="#0f766e" rx="2"/>
+    <line x1="532" y1="173.4245394736842" x2="532" y2="177.21472368421053" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="526" y1="173.4245394736842" x2="538" y2="173.4245394736842" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="526" y1="177.21472368421053" x2="538" y2="177.21472368421053" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="532" y="167.4245394736842" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">15.84 s</text>
+    <text x="532" y="274" text-anchor="middle" font-size="11" fill="#334155">Browser</text>
+    <text x="491" y="292" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">20 Mbps · RTT 40 ms</text>
+    <text x="491" y="307" text-anchor="middle" font-size="10.5" fill="#0f766e">-18.03 s (-53.2%)</text>
+
+    
+    <rect x="638" y="187.4569447368421" width="64" height="69.5430552631579" fill="#94a3b8" rx="2"/>
+    <rect x="638" y="165.55475" width="64" height="21.90219473684209" fill="#334155" rx="2"/>
+    <line x1="670" y1="162.1212105263158" x2="670" y2="169.85501315789475" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="664" y1="162.1212105263158" x2="676" y2="162.1212105263158" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="664" y1="169.85501315789475" x2="676" y2="169.85501315789475" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="670" y="156.1212105263158" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">17.82 s</text>
+    <text x="670" y="274" text-anchor="middle" font-size="11" fill="#334155">Server</text>
+    <rect x="720" y="193.04256578947368" width="64" height="63.957434210526316" fill="#5eead4" rx="2"/>
+    <rect x="720" y="189.6223684210526" width="64" height="3.4201973684210714" fill="#0f766e" rx="2"/>
+    <line x1="752" y1="184.84384210526315" x2="752" y2="192.95840789473687" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="746" y1="184.84384210526315" x2="758" y2="184.84384210526315" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="746" y1="192.95840789473687" x2="758" y2="192.95840789473687" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="752" y="178.84384210526315" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">13.13 s</text>
+    <text x="752" y="274" text-anchor="middle" font-size="11" fill="#334155">Browser</text>
+    <text x="711" y="292" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">100 Mbps · RTT 5 ms</text>
+    <text x="711" y="307" text-anchor="middle" font-size="10.5" fill="#0f766e">-4.69 s (-26.3%)</text>
+
+  <!-- Legend -->
+  <g transform="translate(24, 329)">
+    <rect x="0" y="0" width="12" height="12" fill="#94a3b8" rx="2"/>
+    <text x="17" y="10" font-size="11" fill="#334155">Server: nén Wasm</text>
+    <rect x="135" y="0" width="12" height="12" fill="#334155" rx="2"/>
+    <text x="152" y="10" font-size="11" fill="#334155">Server: tải lên &amp; còn lại</text>
+    <rect x="305" y="0" width="12" height="12" fill="#5eead4" rx="2"/>
+    <text x="322" y="10" font-size="11" fill="#334155">Browser: nén Wasm</text>
+    <rect x="448" y="0" width="12" height="12" fill="#0f766e" rx="2"/>
+    <text x="465" y="10" font-size="11" fill="#334155">Browser: tải lên &amp; còn lại</text>
+    <text x="812" y="10" text-anchor="end" font-size="10" fill="#64748b">Nguồn: results/reported-benchmark.json</text>
+  </g>
+</svg>
