@@ -6,9 +6,13 @@
   "description": "Seminar D5: Client-side vs Server-side WebAssembly JPEG compression benchmark",
   "scripts": {
     "start": "node server/index.js",
-    "test:integration": "node scripts/verify-integration.js"
+    "test:integration": "node scripts/verify-integration.js",
+    "measure": "node scripts/measure.js"
   },
   "dependencies": {
     "@jsquash/jpeg": "1.6.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
   }
 }

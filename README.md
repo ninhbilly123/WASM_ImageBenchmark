@@ -37,7 +37,39 @@ npm run test:integration
 
 ### Chạy lại phép đo
 
-**Đang hoàn thiện phần tự động hóa đo hàng loạt.** Giao diện `demo/`, pipeline Wasm dùng chung (`shared/codec.js`) và máy chủ Node.js (`server/index.js`) đã được tích hợp cho cả hai luồng. Mục này sẽ được bổ sung bộ ảnh chuẩn 10 JPEG (~50 MB) và lệnh `npm run measure` (Playwright + giới hạn mạng CDP) để tự động chạy 5 cặp xen kẽ và lưu log vào [`results/`](results/).
+Bộ ảnh cố định gồm **10 ảnh JPEG độ phân giải cao** (`49.612.481` byte ≈ `49,61 MB`) được lưu trực tiếp trong `dataset/` (`01.jpg` → `10.jpg`) kèm nguồn gốc, giấy phép (Creative Commons / Public Domain từ Wikimedia Commons), kích thước pixel, số byte và checksum `sha256` tại [`dataset/manifest.json`](dataset/manifest.json).
+
+Từ bản clone mới, cài dependency và trình duyệt Chromium cho Playwright rồi chạy lệnh đo duy nhất:
+
+```sh
+git clone https://github.com/ninhbilly123/WASM_ImageBenchmark.git
+cd WASM_ImageBenchmark
+npm ci
+npx playwright install chromium
+npm run measure
+```
+
+Lệnh `npm run measure` (`scripts/measure.js`) sẽ tự động:
+1. Kiểm tra tính toàn vẹn (`bytes` và `sha256`) của 10 ảnh theo `dataset/manifest.json`.
+2. Khởi chạy máy chủ Node.js local và chờ `/api/health` xác nhận đã pre-warm codec Wasm.
+3. Mở Chromium headless qua Playwright, chờ trang `demo/` sẵn sàng (`#main[data-benchmark-state="ready"]`), nạp đủ 10 ảnh và áp dụng giới hạn mạng bằng CDP `Network.emulateNetworkConditions` (mặc định `controlled-20mbps`: 20 Mbps = `2.500.000` B/s up/down, RTT `40` ms).
+4. Chạy **5 cặp lượt đo xen kẽ** (cặp lẻ `server → browser`, cặp chẵn `browser → server`), đối chiếu `sha256` đầu ra giữa hai luồng trên từng cặp, in bảng tổng hợp ra terminal và lưu log thô vào tệp mới `results/runs/run-<YYYYMMDD-HHmmss>.json` (không ghi đè `results/reported-benchmark.json`).
+
+Một số tùy chọn hữu ích:
+
+```sh
+# Chạy thử nhanh 1 cặp trên cấu hình mạng mặc định (20 Mbps, RTT 40 ms)
+npm run measure -- --pairs 1
+
+# Chạy cả hai cấu hình mạng: 20 Mbps (40 ms RTT) và 100 Mbps (5 ms RTT)
+npm run measure -- --profiles controlled-20mbps,fast-100mbps
+
+# Mở cửa sổ trình duyệt để quay video minh họa
+npm run measure -- --headed --pairs 1
+
+# Lưu đồng thời vào bộ log chính thức results/reported-benchmark.json (chỉ dùng khi chốt kết quả)
+npm run measure -- --save-reported
+```
 
 ## Hồ sơ seminar
 

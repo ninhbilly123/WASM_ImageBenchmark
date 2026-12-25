@@ -1,0 +1,156 @@
+{
+  "command": "npm run measure -- --pairs 1",
+  "timestamp": "2026-12-25T03:16:31.815Z",
+  "environment": {
+    "os": "Linux 7.3.9-300.fc45.x86_64 (x64)",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+    "cpuCores": 16,
+    "totalMemoryGB": 16.44,
+    "nodeVersion": "v22.23.4",
+    "browserVersion": "Chromium 161.0.8219.4",
+    "codecPackage": "@jsquash/jpeg@1.6.0",
+    "jpegQuality": 75,
+    "concurrency": 1,
+    "prewarm": true,
+    "wasmBinaryBytes": 417994,
+    "serverCodecInitMs": 12.86,
+    "browserCodecInitMs": 21,
+    "throttlingMethod": "Chrome DevTools Protocol Network.emulateNetworkConditions",
+    "headless": true
+  },
+  "dataset": {
+    "fileCount": 10,
+    "inputTotalBytes": 49612481,
+    "inputTotalMB": 49.61,
+    "manifest": "dataset/manifest.json"
+  },
+  "profiles": [
+    {
+      "name": "controlled-20mbps",
+      "network": {
+        "uploadBytesPerSec": 2500000,
+        "downloadBytesPerSec": 2500000,
+        "latencyMs": 40
+      },
+      "pairs": 1,
+      "runs": [
+        {
+          "pair": 1,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "controlled-20mbps-p1-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 33060.6,
+          "browserCompressMs": 0,
+          "serverCompressMs": 12629.88,
+          "serverWriteMs": 5.18,
+          "serverTotalMs": 12648.73,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 1,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p1-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 15588.7,
+          "browserCompressMs": 12567.9,
+          "serverCompressMs": 0,
+          "serverWriteMs": 7.54,
+          "serverTotalMs": 12.57,
+          "outputTotalBytes": 7242131
+        }
+      ],
+      "summary": {
+        "uploadPayloadMB": {
+          "server": {
+            "median": 49.61,
+            "min": 49.61,
+            "max": 49.61,
+            "range": 0
+          },
+          "browser": {
+            "median": 7.24,
+            "min": 7.24,
+            "max": 7.24,
+            "range": 0
+          },
+          "delta": -42.37,
+          "deltaPercent": -85.41
+        },
+        "uploadPayloadBytes": {
+          "server": {
+            "median": 49614111,
+            "min": 49614111,
+            "max": 49614111,
+            "range": 0
+          },
+          "browser": {
+            "median": 7243763,
+            "min": 7243763,
+            "max": 7243763,
+            "range": 0
+          },
+          "delta": -42370348,
+          "deltaPercent": -85.4
+        },
+        "endToEndLatencyMs": {
+          "server": {
+            "median": 33060.6,
+            "min": 33060.6,
+            "max": 33060.6,
+            "range": 0
+          },
+          "browser": {
+            "median": 15588.7,
+            "min": 15588.7,
+            "max": 15588.7,
+            "range": 0
+          },
+          "delta": -17471.9,
+          "deltaPercent": -52.85
+        },
+        "browserCompressMs": {
+          "median": 12567.9,
+          "min": 12567.9,
+          "max": 12567.9,
+          "range": 0
+        },
+        "serverCompressMs": {
+          "median": 12629.88,
+          "min": 12629.88,
+          "max": 12629.88,
+          "range": 0
+        },
+        "serverWriteMs": {
+          "server": {
+            "median": 5.18,
+            "min": 5.18,
+            "max": 5.18,
+            "range": 0
+          },
+          "browser": {
+            "median": 7.54,
+            "min": 7.54,
+            "max": 7.54,
+            "range": 0
+          }
+        }
+      },
+      "sha256Parity": {
+        "totalPairs": 1,
+        "matchedPairs": 1,
+        "allMatched": true,
+        "details": [
+          {
+            "pair": 1,
+            "matched": true,
+            "mismatchedFiles": []
+          }
+        ]
+      }
+    }
+  ]
+}
