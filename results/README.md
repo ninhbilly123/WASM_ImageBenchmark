@@ -17,3 +17,7 @@ Thư mục này lưu lệnh đã chạy và đầu ra thô của từng lượt 
 
 - [`runs/run-20261225-031631.json`](runs/run-20261225-031631.json) — 1 cặp trên `controlled-20mbps` (Việc 3).
 - [`runs/run-20261225-031735.json`](runs/run-20261225-031735.json) — 1 cặp trên `fast-100mbps` (Việc 3).
+
+## Log chạy lại độc lập từ bản clone mới (Việc 6)
+
+- [`runs/run-20261225-063217.json`](runs/run-20261225-063217.json) — 5 cặp trên `controlled-20mbps`, máy Windows `10.0.26300` (`i5-12500H`, Node `v24.11.1`, Chromium `161.0.8219.4`), lệnh `npm run measure -- --profiles controlled-20mbps`, khớp `sha256` 5/5 cặp.
