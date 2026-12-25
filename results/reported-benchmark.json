@@ -1,0 +1,547 @@
+{
+  "command": "npm run measure -- --profiles controlled-20mbps,fast-100mbps --save-reported",
+  "timestamp": "2026-12-25T03:24:53.033Z",
+  "environment": {
+    "os": "Linux 7.3.9-300.fc45.x86_64 (x64)",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+    "cpuCores": 16,
+    "totalMemoryGB": 16.44,
+    "nodeVersion": "v22.23.4",
+    "browserVersion": "Chromium 161.0.8219.4",
+    "codecPackage": "@jsquash/jpeg@1.6.0",
+    "jpegQuality": 75,
+    "concurrency": 1,
+    "prewarm": true,
+    "wasmBinaryBytes": 417994,
+    "serverCodecInitMs": 13.6,
+    "browserCodecInitMs": 21.3,
+    "throttlingMethod": "Chrome DevTools Protocol Network.emulateNetworkConditions",
+    "headless": true
+  },
+  "dataset": {
+    "fileCount": 10,
+    "inputTotalBytes": 49612481,
+    "inputTotalMB": 49.61,
+    "manifest": "dataset/manifest.json"
+  },
+  "profiles": [
+    {
+      "name": "controlled-20mbps",
+      "network": {
+        "uploadBytesPerSec": 2500000,
+        "downloadBytesPerSec": 2500000,
+        "latencyMs": 40
+      },
+      "pairs": 5,
+      "runs": [
+        {
+          "pair": 1,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "controlled-20mbps-p1-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 33716.1,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13272.23,
+          "serverWriteMs": 6.67,
+          "serverTotalMs": 13291.84,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 1,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p1-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 15838.1,
+          "browserCompressMs": 12814.3,
+          "serverCompressMs": 0,
+          "serverWriteMs": 9.56,
+          "serverTotalMs": 14.69,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 2,
+          "orderInPair": 1,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p2-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 15876.5,
+          "browserCompressMs": 12846.8,
+          "serverCompressMs": 0,
+          "serverWriteMs": 5.23,
+          "serverTotalMs": 11.37,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 2,
+          "orderInPair": 2,
+          "mode": "server",
+          "runId": "controlled-20mbps-p2-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 34045.8,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13639.93,
+          "serverWriteMs": 4.23,
+          "serverTotalMs": 13654.12,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 3,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "controlled-20mbps-p3-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 33864.5,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13512.15,
+          "serverWriteMs": 4.13,
+          "serverTotalMs": 13525.51,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 3,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p3-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 15776.2,
+          "browserCompressMs": 12751.1,
+          "serverCompressMs": 0,
+          "serverWriteMs": 6.14,
+          "serverTotalMs": 11.34,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 4,
+          "orderInPair": 1,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p4-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 15547.9,
+          "browserCompressMs": 12501.7,
+          "serverCompressMs": 0,
+          "serverWriteMs": 6.69,
+          "serverTotalMs": 11.68,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 4,
+          "orderInPair": 2,
+          "mode": "server",
+          "runId": "controlled-20mbps-p4-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 33479.2,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13031.64,
+          "serverWriteMs": 4.51,
+          "serverTotalMs": 13045.33,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 5,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "controlled-20mbps-p5-server",
+          "uploadPayloadBytes": 49614111,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 33935.3,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13517.79,
+          "serverWriteMs": 4.06,
+          "serverTotalMs": 13533.58,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 5,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "controlled-20mbps-p5-browser",
+          "uploadPayloadBytes": 7243763,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 16286.5,
+          "browserCompressMs": 13242.8,
+          "serverCompressMs": 0,
+          "serverWriteMs": 6.39,
+          "serverTotalMs": 11.71,
+          "outputTotalBytes": 7242131
+        }
+      ],
+      "summary": {
+        "uploadPayloadMB": {
+          "server": {
+            "median": 49.61,
+            "min": 49.61,
+            "max": 49.61,
+            "range": 0
+          },
+          "browser": {
+            "median": 7.24,
+            "min": 7.24,
+            "max": 7.24,
+            "range": 0
+          },
+          "delta": -42.37,
+          "deltaPercent": -85.41
+        },
+        "uploadPayloadBytes": {
+          "server": {
+            "median": 49614111,
+            "min": 49614111,
+            "max": 49614111,
+            "range": 0
+          },
+          "browser": {
+            "median": 7243763,
+            "min": 7243763,
+            "max": 7243763,
+            "range": 0
+          },
+          "delta": -42370348,
+          "deltaPercent": -85.4
+        },
+        "endToEndLatencyMs": {
+          "server": {
+            "median": 33864.5,
+            "min": 33479.2,
+            "max": 34045.8,
+            "range": 566.6
+          },
+          "browser": {
+            "median": 15838.1,
+            "min": 15547.9,
+            "max": 16286.5,
+            "range": 738.6
+          },
+          "delta": -18026.4,
+          "deltaPercent": -53.23
+        },
+        "browserCompressMs": {
+          "median": 12814.3,
+          "min": 12501.7,
+          "max": 13242.8,
+          "range": 741.1
+        },
+        "serverCompressMs": {
+          "median": 13512.15,
+          "min": 13031.64,
+          "max": 13639.93,
+          "range": 608.29
+        },
+        "serverWriteMs": {
+          "server": {
+            "median": 4.23,
+            "min": 4.06,
+            "max": 6.67,
+            "range": 2.61
+          },
+          "browser": {
+            "median": 6.39,
+            "min": 5.23,
+            "max": 9.56,
+            "range": 4.33
+          }
+        }
+      },
+      "sha256Parity": {
+        "totalPairs": 5,
+        "matchedPairs": 5,
+        "allMatched": true,
+        "details": [
+          {
+            "pair": 1,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 2,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 3,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 4,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 5,
+            "matched": true,
+            "mismatchedFiles": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "fast-100mbps",
+      "network": {
+        "uploadBytesPerSec": 12500000,
+        "downloadBytesPerSec": 12500000,
+        "latencyMs": 5
+      },
+      "pairs": 5,
+      "runs": [
+        {
+          "pair": 1,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "fast-100mbps-p1-server",
+          "uploadPayloadBytes": 49614106,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 18098.8,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13784.21,
+          "serverWriteMs": 4.36,
+          "serverTotalMs": 13797.77,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 1,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "fast-100mbps-p1-browser",
+          "uploadPayloadBytes": 7243758,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 14061.2,
+          "browserCompressMs": 13401.5,
+          "serverCompressMs": 0,
+          "serverWriteMs": 3.02,
+          "serverTotalMs": 7.98,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 2,
+          "orderInPair": 1,
+          "mode": "browser",
+          "runId": "fast-100mbps-p2-browser",
+          "uploadPayloadBytes": 7243758,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 13894.3,
+          "browserCompressMs": 13220.2,
+          "serverCompressMs": 0,
+          "serverWriteMs": 8.8,
+          "serverTotalMs": 13.95,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 2,
+          "orderInPair": 2,
+          "mode": "server",
+          "runId": "fast-100mbps-p2-server",
+          "uploadPayloadBytes": 49614106,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 18489.2,
+          "browserCompressMs": 0,
+          "serverCompressMs": 14218.77,
+          "serverWriteMs": 6.49,
+          "serverTotalMs": 14234.94,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 3,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "fast-100mbps-p3-server",
+          "uploadPayloadBytes": 49614106,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 17820.1,
+          "browserCompressMs": 0,
+          "serverCompressMs": 13551.98,
+          "serverWriteMs": 4.03,
+          "serverTotalMs": 13566.55,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 3,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "fast-100mbps-p3-browser",
+          "uploadPayloadBytes": 7243758,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 13130,
+          "browserCompressMs": 12463.5,
+          "serverCompressMs": 0,
+          "serverWriteMs": 5.79,
+          "serverTotalMs": 11.06,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 4,
+          "orderInPair": 1,
+          "mode": "browser",
+          "runId": "fast-100mbps-p4-browser",
+          "uploadPayloadBytes": 7243758,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 12479.9,
+          "browserCompressMs": 11813.2,
+          "serverCompressMs": 0,
+          "serverWriteMs": 6.47,
+          "serverTotalMs": 11.68,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 4,
+          "orderInPair": 2,
+          "mode": "server",
+          "runId": "fast-100mbps-p4-server",
+          "uploadPayloadBytes": 49614106,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 17398.4,
+          "browserCompressMs": 0,
+          "serverCompressMs": 12817.83,
+          "serverWriteMs": 3.73,
+          "serverTotalMs": 12830.19,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 5,
+          "orderInPair": 1,
+          "mode": "server",
+          "runId": "fast-100mbps-p5-server",
+          "uploadPayloadBytes": 49614106,
+          "uploadPayloadMB": 49.61,
+          "endToEndLatencyMs": 16982.1,
+          "browserCompressMs": 0,
+          "serverCompressMs": 12602.57,
+          "serverWriteMs": 4.3,
+          "serverTotalMs": 12615.67,
+          "outputTotalBytes": 7242131
+        },
+        {
+          "pair": 5,
+          "orderInPair": 2,
+          "mode": "browser",
+          "runId": "fast-100mbps-p5-browser",
+          "uploadPayloadBytes": 7243758,
+          "uploadPayloadMB": 7.24,
+          "endToEndLatencyMs": 12610.2,
+          "browserCompressMs": 11947.6,
+          "serverCompressMs": 0,
+          "serverWriteMs": 2.27,
+          "serverTotalMs": 6.95,
+          "outputTotalBytes": 7242131
+        }
+      ],
+      "summary": {
+        "uploadPayloadMB": {
+          "server": {
+            "median": 49.61,
+            "min": 49.61,
+            "max": 49.61,
+            "range": 0
+          },
+          "browser": {
+            "median": 7.24,
+            "min": 7.24,
+            "max": 7.24,
+            "range": 0
+          },
+          "delta": -42.37,
+          "deltaPercent": -85.41
+        },
+        "uploadPayloadBytes": {
+          "server": {
+            "median": 49614106,
+            "min": 49614106,
+            "max": 49614106,
+            "range": 0
+          },
+          "browser": {
+            "median": 7243758,
+            "min": 7243758,
+            "max": 7243758,
+            "range": 0
+          },
+          "delta": -42370348,
+          "deltaPercent": -85.4
+        },
+        "endToEndLatencyMs": {
+          "server": {
+            "median": 17820.1,
+            "min": 16982.1,
+            "max": 18489.2,
+            "range": 1507.1
+          },
+          "browser": {
+            "median": 13130,
+            "min": 12479.9,
+            "max": 14061.2,
+            "range": 1581.3
+          },
+          "delta": -4690.1,
+          "deltaPercent": -26.32
+        },
+        "browserCompressMs": {
+          "median": 12463.5,
+          "min": 11813.2,
+          "max": 13401.5,
+          "range": 1588.3
+        },
+        "serverCompressMs": {
+          "median": 13551.98,
+          "min": 12602.57,
+          "max": 14218.77,
+          "range": 1616.2
+        },
+        "serverWriteMs": {
+          "server": {
+            "median": 4.3,
+            "min": 3.73,
+            "max": 6.49,
+            "range": 2.76
+          },
+          "browser": {
+            "median": 5.79,
+            "min": 2.27,
+            "max": 8.8,
+            "range": 6.53
+          }
+        }
+      },
+      "sha256Parity": {
+        "totalPairs": 5,
+        "matchedPairs": 5,
+        "allMatched": true,
+        "details": [
+          {
+            "pair": 1,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 2,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 3,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 4,
+            "matched": true,
+            "mismatchedFiles": []
+          },
+          {
+            "pair": 5,
+            "matched": true,
+            "mismatchedFiles": []
+          }
+        ]
+      }
+    }
+  ]
+}
