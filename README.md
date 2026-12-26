@@ -71,16 +71,18 @@ npm run measure -- --headed --pairs 1
 npm run measure -- --save-reported
 ```
 
+Bộ log chính thức dùng cho báo cáo nằm tại [`results/reported-benchmark.json`](results/reported-benchmark.json) (trùng từng byte với log thô [`results/runs/run-20261225-032453.json`](results/runs/run-20261225-032453.json)); log chạy lại độc lập từ bản clone mới nằm tại [`results/runs/run-20261225-063217.json`](results/runs/run-20261225-063217.json). Xem thêm mô tả danh sách log tại [`results/README.md`](results/README.md).
+
 ## Hồ sơ seminar
 
 | Tệp | Nội dung |
 | --- | --- |
-| [REPORT.md](REPORT.md) | Báo cáo tối đa 3 trang. |
-| [results/](results/) | Lệnh đã chạy và kết quả thô của từng lượt được báo cáo. |
-| `slides.pdf` | Tệp slide sẽ xuất từ bản trình bày hoàn chỉnh. Dàn ý nằm trong `TALK.md`. |
+| [REPORT.md](REPORT.md) | Báo cáo tối đa 3 trang (URL GitHub ở dòng đầu, số liệu đối chiếu log nguồn). |
+| [results/](results/) | Lệnh đã chạy, log chính thức và đầu ra thô từng lượt. |
+| `slides.pdf` | Tệp slide xuất từ bản trình bày hoàn chỉnh ở thư mục gốc (dàn ý trong `TALK.md`). |
 | [TALK.md](TALK.md) | Link video tối đa 8 phút và dàn ý trình bày. |
-| [AI-LOG.md](AI-LOG.md) | Nhật ký sử dụng AI, phần đã sửa và bằng chứng kiểm tra. |
-| [SELF_ASSESSMENT_REPORT.md](SELF_ASSESSMENT_REPORT.md) | Điểm tự chấm và minh chứng theo rubric. |
+| [AI-LOG.md](AI-LOG.md) | Nhật ký sử dụng AI, phần đã sửa/loại bỏ và bằng chứng kiểm tra. |
+| [SELF_ASSESSMENT_REPORT.md](SELF_ASSESSMENT_REPORT.md) | Điểm tự chấm và minh chứng theo 6 tiêu chí rubric. |
 
 ## Nộp bài
 
@@ -92,7 +94,7 @@ npm run measure -- --save-reported
 
 ### Kiểm tra trước khi nộp ZIP
 
-- [ ] Clone repo GitHub công khai vào thư mục mới, chỉ làm theo README và kiểm tra kết quả chạy lại nằm trong độ phân tán đã báo cáo.
-- [ ] `REPORT.md` có URL GitHub ở dòng đầu, dài tối đa 3 trang và mọi số đo trong báo cáo lẫn slide đều xuất hiện trong log.
+- [x] Clone repo GitHub công khai vào thư mục mới, chỉ làm theo README và kiểm tra kết quả chạy lại (đã đối chiếu độc lập tại [`results/runs/run-20261225-063217.json`](results/runs/run-20261225-063217.json) và nêu rõ khác biệt CPU/OS trong [`REPORT.md`](REPORT.md)).
+- [ ] `REPORT.md` có URL GitHub ở dòng đầu, dài tối đa 3 trang và mọi số đo trong báo cáo lẫn slide đều xuất hiện trong log *(đã hoàn tất và kiểm tra `REPORT.md` ≤ 3 trang A4 khớp `results/reported-benchmark.json`; cần đối chiếu lại sau khi xuất `slides.pdf`)*.
 - [ ] Hoàn thành phần kiểm tra trong [TALK.md](TALK.md), gồm quyền xem video và tệp `slides.pdf` ở thư mục gốc.
-- [ ] Mở ZIP để kiểm tra có `.git` và đủ hồ sơ. Tổng điểm trong tên ZIP khớp với bảng tự chấm.
+- [ ] Mở ZIP để kiểm tra có `.git` và đủ hồ sơ (không đóng gói `node_modules/` và `tmp/`). Tổng điểm trong tên ZIP khớp với bảng tự chấm trong [SELF_ASSESSMENT_REPORT.md](SELF_ASSESSMENT_REPORT.md).
