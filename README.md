@@ -95,6 +95,6 @@ Bộ log chính thức dùng cho báo cáo nằm tại [`results/reported-benchm
 ### Kiểm tra trước khi nộp ZIP
 
 - [x] Clone repo GitHub công khai vào thư mục mới, chỉ làm theo README và kiểm tra kết quả chạy lại (đã đối chiếu độc lập tại [`results/runs/run-20261225-063217.json`](results/runs/run-20261225-063217.json) và nêu rõ khác biệt CPU/OS trong [`REPORT.md`](REPORT.md)).
-- [ ] `REPORT.md` có URL GitHub ở dòng đầu, dài tối đa 3 trang và mọi số đo trong báo cáo lẫn slide đều xuất hiện trong log *(đã hoàn tất và kiểm tra `REPORT.md` ≤ 3 trang A4 khớp `results/reported-benchmark.json`; cần đối chiếu lại sau khi xuất `slides.pdf`)*.
-- [ ] Hoàn thành phần kiểm tra trong [TALK.md](TALK.md), gồm quyền xem video và tệp `slides.pdf` ở thư mục gốc.
-- [ ] Mở ZIP để kiểm tra có `.git` và đủ hồ sơ (không đóng gói `node_modules/` và `tmp/`). Tổng điểm trong tên ZIP khớp với bảng tự chấm trong [SELF_ASSESSMENT_REPORT.md](SELF_ASSESSMENT_REPORT.md).
+- [x] `REPORT.md` có URL GitHub ở dòng đầu, dài tối đa 3 trang và mọi số đo trong báo cáo lẫn [`slides.pdf`](slides.pdf) đều xuất hiện trong log [`results/reported-benchmark.json`](results/reported-benchmark.json) và [`results/runs/run-20261225-063217.json`](results/runs/run-20261225-063217.json).
+- [x] Hoàn thành phần kiểm tra trong [TALK.md](TALK.md), gồm quyền xem video công khai (`07:58`) và tệp [`slides.pdf`](slides.pdf) ở thư mục gốc.
+- [ ] Mở ZIP `23120244-23120285-23120314_94.zip` để kiểm tra có `.git` và đủ hồ sơ (không đóng gói `node_modules/` và `tmp/`). Tổng điểm trong tên ZIP khớp `94 / 100` trong [SELF_ASSESSMENT_REPORT.md](SELF_ASSESSMENT_REPORT.md).
